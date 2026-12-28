@@ -168,6 +168,7 @@ li a{
 }
 .center-side{
  width: 70%;
+ text-align: center;
 }
 .center-side span{
     margin:0 2px ;
