@@ -1,0 +1,944 @@
+/* Extra Small */
+@media screen and (max-width: 600px) {
+  .container{
+    width: 80%;
+     margin: auto;
+  }
+  .left-side{
+    font-size: 16px;
+    font-weight: 800;
+    width: 15%;
+}
+.center-side a{
+   font-size: 12px;
+   font-weight: 600;
+}
+.center-side{
+ width: 70%;
+}
+.center-side span{
+    margin:0 2px ;
+}
+.navbar.d-flex{
+    justify-content:flex-start;
+}
+.right-side{
+     font-size: 10px;
+     width: 20%;
+     text-align: center;
+}
+.left-hero{
+    width: 90%;
+}  
+.hero.d-flex{
+    flex-direction: column;
+    height: 170vh;
+}
+.right-hero{
+   width: 90%;
+}
+.h-btn{
+    width: 80%;
+    margin: 0 auto 20px ;
+     font-size: 14px;
+    font-weight: 700;
+}
+br{
+    display: none;
+}
+.artical .container{
+   flex-direction: column;
+    width: 80%;
+   margin: auto;
+}
+.artical div.a-left{
+    width: 100%;
+}
+.artical div.a-right{
+width: 100%;
+}
+.artical-head h3{
+font-size: 32px;
+font-weight: 900;
+}
+.trend{
+    width: 30%;
+    font-size: 12px;
+    text-align: center;
+}
+.card-info h4 {
+    font-size: 18px;
+    font-weight: 700;
+}
+.card-info p {
+    font-size: 14px;
+    font-weight: 500;
+}
+.publication-info {
+    font-weight: 500;
+    font-size: 10px;
+    text-align: center;
+}
+.more.h-btn.h-btn1{
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+.authors div.bg-1{
+   display: none;
+}
+.author-cards{
+   flex-direction: column;
+   width: 80%;
+   margin: 0 auto 30px ;
+   row-gap: 24px;
+}
+.author-card{
+    width: 100%;
+}
+.rebellion-section{
+    flex-direction: column;
+     width: 80%;
+    margin: 0 auto 30px ;
+    row-gap: 24px;
+}
+.r-r-section{
+    width: 100%;
+}
+.r-l-section{
+    width: 100%;
+}
+.more.f-24{
+    width: 100%;
+  margin: auto;
+}
+.top-footer{
+    flex-wrap: wrap;
+     width: 80%;
+    margin: 0 auto 30px ;
+    row-gap: 24px;
+}
+.t-l-footer{
+    width: 70%;
+}
+.t-b-footer{
+width:30%;
+}
+.t-r-footer{
+width: 100%;
+}
+.bottom-footer{
+      width: 80%;
+    margin: auto ;
+}
+li a{
+    font-size:16px ;
+}
+.top-footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.bottom-footer p{
+ font-size: 16px;
+  font-weight: 600;
+}
+.bottom-footer a{
+ font-size: 14px;
+  font-weight: 600;
+  margin: 0 15px ;
+  color: white;
+}
+.footer-img h2 {
+    transform:unset;
+}
+}
+/* small and large phone */
+@media only screen and (min-width: 600px) {
+  .container{
+    width: 80%;
+     margin: auto;
+  }
+  .left-side{
+    font-size: 16px;
+    font-weight: 800;
+    width: 15%;
+}
+.center-side a{
+   font-size: 12px;
+   font-weight: 600;
+}
+.center-side{
+ width: 70%;
+}
+.center-side span{
+    margin:0 2px ;
+}
+.navbar.d-flex{
+    justify-content:flex-start;
+}
+.right-side{
+     font-size: 10px;
+     width: 20%;
+     text-align: center;
+}
+.left-hero{
+    width: 90%;
+}  
+.hero.d-flex{
+    flex-direction: column;
+    height: 170vh;
+}
+.right-hero{
+   width: 90%;
+}
+.h-btn{
+    width: 80%;
+    margin: 0 auto 20px ;
+     font-size: 14px;
+    font-weight: 700;
+}
+br{
+    display: none;
+}
+.artical .container{
+   flex-direction: column;
+    width: 80%;
+   margin: auto;
+}
+.artical div.a-left{
+    width: 100%;
+}
+.artical div.a-right{
+width: 100%;
+}
+.artical-head h3{
+font-size: 32px;
+font-weight: 900;
+}
+.trend{
+    width: 30%;
+    font-size: 12px;
+    text-align: center;
+}
+.card-info h4 {
+    font-size: 18px;
+    font-weight: 700;
+}
+.card-info p {
+    font-size: 14px;
+    font-weight: 500;
+}
+.publication-info {
+    font-weight: 500;
+    font-size: 10px;
+    text-align: center;
+}
+.more.h-btn.h-btn1{
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+.authors div.bg-1{
+   display: none;
+}
+.author-cards{
+   flex-direction: column;
+   width: 80%;
+   margin: 0 auto 30px ;
+   row-gap: 24px;
+}
+.author-card{
+    width: 100%;
+}
+.rebellion-section{
+    flex-direction: column;
+     width: 80%;
+    margin: 0 auto 30px ;
+    row-gap: 24px;
+}
+.r-r-section{
+    width: 100%;
+}
+.r-l-section{
+    width: 100%;
+}
+.more.f-24{
+    width: 100%;
+  margin: auto;
+}
+.top-footer{
+    flex-wrap: wrap;
+     width: 80%;
+    margin: 0 auto 30px ;
+    row-gap: 24px;
+}
+.t-l-footer{
+    width: 70%;
+}
+.t-b-footer{
+width:30%;
+}
+.t-r-footer{
+width: 100%;
+}
+.bottom-footer{
+      width: 80%;
+    margin: auto ;
+}
+li a{
+    font-size:16px ;
+}
+.top-footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.bottom-footer p{
+ font-size: 16px;
+  font-weight: 600;
+}
+.bottom-footer a{
+ font-size: 14px;
+  font-weight: 600;
+  margin: 0 15px ;
+  color: white;
+}
+.footer-img h2 {
+    transform:unset;
+}
+}
+/* medium - tablet */
+@media only screen and (min-width: 768px) {
+ .container{
+    width: 98%;
+     margin: auto;
+  }
+  .left-side{
+    font-size: 20px;
+    font-weight: 800;
+    width: 20%;
+}
+.center-side a{
+   font-size: 14px;
+   font-weight: 600;
+}
+.center-side{
+ width: 60%;
+}
+.center-side span{
+    margin:0 2px ;
+}
+.navbar.d-flex{
+    justify-content:flex-start;
+}
+.right-side{
+     font-size: 14px;
+     font-weight: 600;
+     width: 20%;
+     text-align: center;
+}
+.left-hero{
+    width: 45%;
+}  
+.hero.d-flex{
+    flex-direction: row;
+    height: 100vh;
+}
+.right-hero{
+   width: 45%;
+}
+.left-hero p{
+ font-size:18px ;
+    font-weight: 500;
+}
+.left-hero h1{
+    font-size:30px ;
+    font-weight:900 ;
+    margin-top: 50px;
+}
+.h-btn{
+    width: 80%;
+    margin: 0 auto 20px ;
+     font-size: 14px;
+    font-weight: 700;
+}
+br{
+    display: none;
+}
+.artical .container{
+   flex-direction: row;
+   width: 95%;
+}
+.artical div.a-left{
+    width: 65%;
+}
+.artical div.a-right{
+width: 33%;
+}
+.artical-head h3{
+font-size: 30px;
+font-weight: 900;
+}
+.trend{
+    width: 30%;
+    font-size: 12px;
+    text-align: center;
+}
+.card-info h4 {
+    font-size: 16px;
+    font-weight: 700;
+}
+.card-info p {
+    font-size: 14px;
+    font-weight: 500;
+}
+.publication-info {
+    font-weight: 500;
+    font-size: 10px;
+    text-align: center;
+}
+.a-right-card h3 {
+    font-size: 16px;
+    font-weight: 900;
+    margin: 10px 0;
+}
+.c-sections h5 {
+    font-size: 14px;
+    font-weight: 700;
+}
+.c-sections span {
+    font-size: 20px;
+    font-weight: 900;
+}
+.more.h-btn.h-btn1{
+    margin-top: 0;
+    margin-bottom: 30px;
+    width: 100%;
+}
+.author-cards{
+    width: 95%;
+   flex-direction: row;
+   flex-wrap: wrap;
+   row-gap: 24px;
+}
+.author-card{
+    width: 48%;
+}
+.rebellion-section{
+    flex-direction: row;
+     width: 100%;
+    row-gap: 24px;
+}
+.r-r-section{
+    width: 48%;
+}
+.r-l-section{
+    width: 48%;
+}
+.more.f-24{
+    width: 48%;
+}
+.author-head h3 {
+    font-size: 32px;
+    font-weight: 900;
+}
+.author-head p {
+    font-size: 18px;
+    font-weight: 600;
+}
+.r-r-section h4 {
+    font-size: 24px;
+    font-weight: 900;
+}
+.r-r-section p {
+    font-size: 14px;
+    font-weight: 600;
+}
+.r-r-section h5 {
+    font-size: 16px;
+    font-weight: 600;
+    transform: translateY(-10px);
+}
+.r-r-section div.d-flex {
+    column-gap: 10px;
+}
+.r-r-section span {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 5px;
+}
+.saying h5 {
+    font-size: 24px;
+    font-weight: 900;
+}
+.saying-1 p{
+    font-size: 14px;
+    font-weight: 600;
+}
+.saying-info h6 {
+    font-size: 15px;
+    font-weight: 700;
+}
+.top-footer{
+    flex-wrap: wrap;
+     width: 80%;
+    margin: 0 auto 30px ;
+    row-gap: 24px;
+}
+.t-l-footer{
+    width: 70%;
+}
+.t-b-footer{
+width:30%;
+}
+.t-r-footer{
+width: 100%;
+}
+.bottom-footer{
+      width: 80%;
+    margin: auto ;
+}
+li a{
+    font-size:16px ;
+}
+.top-footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.bottom-footer p{
+ font-size: 16px;
+  font-weight: 600;
+}
+.bottom-footer a{
+ font-size: 14px;
+  font-weight: 600;
+  margin: 0 15px ;
+  color: white;
+}
+.footer-img h2 {
+    transform:unset;
+}
+}
+/* large - lapto and computer */
+@media only screen and (min-width: 992px) {
+ .container{
+    width: 98%;
+     margin: auto;
+  }
+  .left-side{
+    font-size: 20px;
+    font-weight: 800;
+    width: 20%;
+}
+.center-side a{
+   font-size: 14px;
+   font-weight: 600;
+}
+.center-side{
+ width: 60%;
+}
+.center-side span{
+    margin:0 2px ;
+}
+.navbar.d-flex{
+    justify-content:flex-start;
+}
+.right-side{
+     font-size: 14px;
+     font-weight: 600;
+     width: 20%;
+     text-align: center;
+}
+.left-hero{
+    width: 45%;
+}  
+.hero.d-flex{
+    flex-direction: row;
+    height: 100vh;
+}
+.right-hero{
+   width: 45%;
+}
+.left-hero p{
+ font-size:18px ;
+    font-weight: 500;
+}
+.left-hero h1{
+    font-size:30px ;
+    font-weight:900 ;
+    margin-top: 50px;
+}
+.h-btn{
+    width: 80%;
+    margin: 0 auto 20px ;
+     font-size: 14px;
+    font-weight: 700;
+}
+br{
+    display: none;
+}
+.artical .container{
+   flex-direction: row;
+   width: 95%;
+}
+.artical div.a-left{
+    width: 65%;
+}
+.artical div.a-right{
+width: 33%;
+}
+.artical-head h3{
+font-size: 30px;
+font-weight: 900;
+}
+.trend{
+    width: 30%;
+    font-size: 12px;
+    text-align: center;
+}
+.card-info h4 {
+    font-size: 16px;
+    font-weight: 700;
+}
+.card-info p {
+    font-size: 14px;
+    font-weight: 500;
+}
+.publication-info {
+    font-weight: 500;
+    font-size: 10px;
+    text-align: center;
+}
+.a-right-card h3 {
+    font-size: 16px;
+    font-weight: 900;
+    margin: 10px 0;
+}
+.c-sections h5 {
+    font-size: 14px;
+    font-weight: 700;
+}
+.c-sections span {
+    font-size: 20px;
+    font-weight: 900;
+}
+.more.h-btn.h-btn1{
+    margin-top: 0;
+    margin-bottom: 30px;
+    width: 100%;
+}
+.author-cards{
+    width: 95%;
+   flex-direction: row;
+   flex-wrap: wrap;
+   row-gap: 24px;
+}
+.author-card{
+    width: 48%;
+}
+.rebellion-section{
+    flex-direction: row;
+     width: 100%;
+    row-gap: 24px;
+}
+.r-r-section{
+    width: 48%;
+}
+.r-l-section{
+    width: 48%;
+}
+.more.f-24{
+    width: 48%;
+}
+.author-head h3 {
+    font-size: 32px;
+    font-weight: 900;
+}
+.author-head p {
+    font-size: 18px;
+    font-weight: 600;
+}
+.r-r-section h4 {
+    font-size: 24px;
+    font-weight: 900;
+}
+.r-r-section p {
+    font-size: 14px;
+    font-weight: 600;
+}
+.r-r-section h5 {
+    font-size: 16px;
+    font-weight: 600;
+    transform: translateY(-10px);
+}
+.r-r-section div.d-flex {
+    column-gap: 10px;
+}
+.r-r-section span {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 5px;
+}
+.saying h5 {
+    font-size: 24px;
+    font-weight: 900;
+}
+.saying-1 p{
+    font-size: 14px;
+    font-weight: 600;
+}
+.saying-info h6 {
+    font-size: 15px;
+    font-weight: 700;
+}
+.top-footer{
+    flex-wrap: wrap;
+     width: 80%;
+    margin: 0 auto 30px ;
+    row-gap: 24px;
+}
+.t-l-footer{
+    width: 70%;
+}
+.t-b-footer{
+width:30%;
+}
+.t-r-footer{
+width: 100%;
+}
+.bottom-footer{
+      width: 80%;
+    margin: auto ;
+}
+li a{
+    font-size:16px ;
+}
+.top-footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.bottom-footer p{
+ font-size: 16px;
+  font-weight: 600;
+}
+.bottom-footer a{
+ font-size: 14px;
+  font-weight: 600;
+  margin: 0 15px ;
+  color: white;
+}
+.footer-img h2 {
+    transform:unset;
+}
+}
+ /* x large */
+@media only screen and (min-width: 1200px) {
+ .container{
+    width: 80%;
+     margin: auto;
+  }
+  .left-side{
+    font-size: 30px;
+    font-weight: 800;
+    width: 20%;
+}
+.center-side a{
+   font-size: 14px;
+   font-weight: 600;
+}
+.center-side{
+ width: 60%;
+ text-align: center;
+}
+.center-side span{
+    margin:0 20px ;
+}
+.navbar.d-flex{
+  justify-content: space-between;
+    align-items: baseline;
+}
+.right-side{
+     font-size: 14px;
+     font-weight: 700;
+     width: 15%;
+     text-align: center;
+}
+.left-hero{
+    width: 48%;
+}  
+.hero.d-flex{
+    flex-direction: row;
+    height: 110vh;
+}
+.right-hero{
+   width: 48%;
+}
+.left-hero p{
+    font-size:24px ;
+    font-weight: 500;
+}
+.left-hero h1{
+    font-size:72px ;
+    font-weight:900 ;
+    margin-top: 50px;
+}
+.h-btn{
+    width: 45%;
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 10px;
+}
+br{
+    display: block;
+}
+.artical .container{
+   flex-direction: row;
+   width: 80%;
+}
+.artical div.a-left{
+    width: 65%;
+}
+.artical div.a-right{
+width: 33%;
+}
+.artical-head h3{
+font-size: 48px;
+font-weight: 900;
+}
+.trend{
+    width: 30%;
+    font-size: 14px;
+    text-align: center;
+}
+.card-info h4 {
+    font-size: 24px;
+    font-weight: 700;
+}
+.card-info p {
+    font-size: 18px;
+    font-weight: 400;
+}
+.publication-info {
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+}
+.a-right-card h3 {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+.c-sections h5{
+    font-size: 18px;
+    font-weight: 700;
+}
+.c-sections span {
+    font-size: 36px;
+    font-weight: 900;
+}
+.more.h-btn.h-btn1{
+    margin: 0;
+    width: 50%;
+}
+.authors{
+    padding-bottom: 60px;
+}
+.author-cards{
+    width: 100%;
+   flex-direction: row;
+   flex-wrap: wrap;
+   row-gap: 24px;
+   margin-bottom: 30px;
+}
+.author-card{
+    width: 32%;
+}
+.rebellion-section{
+    flex-direction: row;
+     width: 100%;
+    row-gap: 24px;
+}
+.r-r-section{
+    width: 48%;
+}
+.r-l-section{
+    width: 48%;
+}
+.f-24 .more.f-24.h-btn{
+    width: 60%;
+}
+.author-head h3 {
+    font-size: 48px;
+    font-weight: 900;
+}
+.author-head p {
+    font-size: 20px;
+    font-weight: 600;
+}
+.r-r-section h4 {
+    font-size: 36px;
+    font-weight: 900;
+}
+.r-r-section p {
+    font-size: 20px;
+    font-weight: 600;
+}
+.r-r-section h5 {
+    font-size: 18px;
+    font-weight: 600;
+    transform: translateY(-10px);
+}
+.r-r-section div.d-flex {
+    column-gap: 15px;
+}
+.r-r-section span {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 10px;
+}
+.saying h5 {
+    font-size: 30px;
+    font-weight: 900;
+}
+.saying-1 p{
+    font-size: 18px;
+    font-weight: 600;
+}
+.saying-info h6 {
+    font-size: 18px;
+    font-weight: 700;
+}
+.top-footer{
+    flex-wrap: wrap;
+     width: 100%;
+    margin: 0 auto 30px ;
+    row-gap: 24px;
+}
+.t-l-footer{
+    width: 40%;
+}
+.t-b-footer{
+width: 16%;
+}
+.t-r-footer{
+width: 40%;
+}
+.bottom-footer{
+    width: 100%;
+}
+li a{
+    font-size:18px ;
+}
+.top-footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.bottom-footer p{
+ font-size: 18px;
+  font-weight: 600;
+}
+.bottom-footer a{
+ font-size: 16px;
+  font-weight: 600;
+}
+.footer-img h2 {
+    transform:translateY(10px);
+}
+}
